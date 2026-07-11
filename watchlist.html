@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Your saved CineView watchlist." />
+    <title>CineView | Your Watchlist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="CineView home"><span class="brand-mark">C</span>CineView</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Discover</a>
+        <a class="nav-link is-active" href="watchlist.html">Watchlist <span class="watchlist-count" id="watchlist-count">0</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-intro" aria-labelledby="page-title">
+        <p class="eyebrow">YOUR SHORTLIST</p>
+        <h1 id="page-title">Ready when you are.</h1>
+        <p>Everything you save stays right here in your browser.</p>
+      </section>
+
+      <section class="results-section" aria-labelledby="watchlist-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SAVED TITLES</p>
+            <h2 id="watchlist-heading">Your watchlist</h2>
+          </div>
+          <p class="results-count" id="watchlist-summary"></p>
+        </div>
+
+        <div class="movie-grid" id="watchlist-grid"></div>
+        <div class="empty-state" id="watchlist-empty" hidden>
+          <span class="empty-icon" aria-hidden="true">♡</span>
+          <h3>Your list is wide open.</h3>
+          <p>Head to Discover and save a few titles for later.</p>
+          <a class="primary-link" href="index.html">Discover titles</a>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

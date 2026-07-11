@@ -1,0 +1,60 @@
+ <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CineView: discover films and build a personal watchlist." />
+    <title>CineView | Find your next watch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="CineView home"><span class="brand-mark">C</span>CineView</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link is-active" href="index.html">Discover</a>
+        <a class="nav-link" href="watchlist.html">Watchlist <span class="watchlist-count" id="watchlist-count">0</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">YOUR PERSONAL SCREENING ROOM</p>
+        <h1 id="page-title">Find something worth watching.</h1>
+        <p class="hero-copy">Search thousands of films and series, then keep the ones that catch your eye.</p>
+
+        <form class="search-box" id="search-form" role="search">
+          <label class="sr-only" for="movie-search">Search films and series</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="movie-search" name="query" type="search" placeholder="Search for a title…" autocomplete="off" />
+          <button type="submit">Search</button>
+        </form>
+        <p class="search-note">Results appear after you stop typing for a moment.</p>
+      </section>
+
+      <section class="results-section" aria-labelledby="results-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" id="results-kicker">START EXPLORING</p>
+            <h2 id="results-heading">Browse the catalogue</h2>
+          </div>
+          <p class="results-count" id="results-count" aria-live="polite"></p>
+        </div>
+
+        <p class="status-message" id="search-status" aria-live="polite"></p>
+        <div class="movie-grid" id="results-grid"></div>
+
+        <div class="empty-state" id="initial-state">
+          <span class="empty-icon" aria-hidden="true">✦</span>
+          <h3>A good story is waiting.</h3>
+          <p>Try searching for a favourite film, actor, or series title.</p>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
