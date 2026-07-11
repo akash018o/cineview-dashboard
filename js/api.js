@@ -1,5 +1,5 @@
 // Replace the placeholder below with your free key from https://www.omdbapi.com/apikey.aspx
-const OMDB_API_KEY = "f9550fd7";
+const OMDB_API_KEY = "Add your apo key";
 const OMDB_URL = "https://www.omdbapi.com/";
 
 export function isApiConfigured() {
